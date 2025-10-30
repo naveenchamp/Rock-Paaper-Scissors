@@ -1,0 +1,136 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.appContainer {
+  background-color: #223a5f;
+  min-height: 100vh;
+  color: #fff;
+  text-align: center;
+  font-family: 'Roboto';
+  padding: 20px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 2px solid #fff;
+  border-radius: 10px;
+  padding: 10px 20px;
+}
+
+.scoreBox {
+  background-color: #fff;
+  color: #223a5f;
+  border-radius: 8px;
+  padding: 10px 20px;
+}
+
+.playdivision {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.choiceButton {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.choiceImg {
+  width: 120px;
+  border-radius: 10px;
+  transition: 0.2s;
+}
+
+.choiceImg:hover {
+  transform: scale(1.1);
+}
+
+.resultContainer {
+  margin-top: 50px;
+}
+
+.resultChoices {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  margin-bottom: 30px;
+}
+
+.resultImg {
+  width: 150px;
+}
+
+.resultText {
+  font-weight: 600;
+}
+
+.playAgainBtn {
+  background-color: #fff;
+  color: #223a5f;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.trigger-button {
+  font-size: 16px;
+  color: white;
+  padding: 8px 15px;
+  background-color: #7c69e9;
+  border: none;
+  border-radius: 4px;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+.popup-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #ffffff;
+  width: 400px;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.close-button {
+  align-self: flex-end;
+  background: transparent;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.rules-img {
+  min-width: 200px;
+  width: 250px;
+}
+
+.popup-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.score-value {
+  font-family: 'Roboto';
+  font-size: 24px;
+  font-weight: bold;
+}
